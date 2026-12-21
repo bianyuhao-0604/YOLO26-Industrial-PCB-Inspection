@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 530" role="img" font-family="Arial, sans-serif"><title>PyTorch vs. ONNX: Per-Patch Agreement</title><desc>20 validation tiles (10 positive, 10 negative); final decoded masks.. Source: original onnx_verification.csv; PyTorch CUDA vs. ONNX Runtime CPU</desc>
+<rect width="970" height="530" fill="white"/>
+<text x="36" y="39" font-size="27" text-anchor="start" fill="#26354a" font-weight="700">PyTorch vs. ONNX: Per-Patch Agreement</text>
+<text x="36" y="68" font-size="14" text-anchor="start" fill="#26354a" font-weight="400">20 validation tiles (10 positive, 10 negative); final decoded masks.</text>
+<line x1="90" y1="385.0" x2="935" y2="385.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="390.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">99.95</text>
+<line x1="90" y1="327.7999999999675" x2="935" y2="327.7999999999675" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="332.7999999999675" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">99.96</text>
+<line x1="90" y1="270.6000000000163" x2="935" y2="270.6000000000163" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="275.6000000000163" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">99.97</text>
+<line x1="90" y1="213.39999999998375" x2="935" y2="213.39999999998375" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="218.39999999998375" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">99.98</text>
+<line x1="90" y1="156.2000000000325" x2="935" y2="156.2000000000325" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="161.2000000000325" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">99.99</text>
+<line x1="90" y1="99.0" x2="935" y2="99.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="104.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">100</text>
+<line x1="90" y1="99" x2="90" y2="385" stroke="#486078" stroke-width="1"/>
+<line x1="90" y1="385" x2="935" y2="385" stroke="#486078" stroke-width="1"/>
+<text x="512.5" y="440" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Patch row in verification CSV</text>
+<g transform="translate(26 242.0) rotate(-90)"><text x="0" y="0" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Mask agreement or IoU (%)</text></g>
+<line x1="90.0" y1="385" x2="90.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="90.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">1</text>
+<line x1="267.89473684210526" y1="385" x2="267.89473684210526" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="267.89473684210526" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">5</text>
+<line x1="490.2631578947368" y1="385" x2="490.2631578947368" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="490.2631578947368" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">10</text>
+<line x1="712.6315789473684" y1="385" x2="712.6315789473684" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="712.6315789473684" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">15</text>
+<line x1="935.0" y1="385" x2="935.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="935.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">20</text>
+<polyline fill="none" stroke="#1565c0" stroke-width="2.5" points="90.000,107.379 134.474,108.775 178.947,99.000 223.421,99.000 267.895,99.000 312.368,108.775 356.842,99.000 401.316,99.000 445.789,99.000 490.263,110.172 534.737,99.000 579.211,99.000 623.684,99.000 668.158,99.000 712.632,99.000 757.105,99.000 801.579,99.000 846.053,99.000 890.526,99.000 935.000,99.000"/>
+<circle cx="90.0" cy="107.37890625000045" r="4" fill="#1565c0"><title>Pixel equality: x=1, y=99.998535</title></circle>
+<circle cx="134.4736842105263" cy="108.77539062500057" r="4" fill="#1565c0"><title>Pixel equality: x=2, y=99.998291</title></circle>
+<circle cx="178.94736842105263" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=3, y=100</title></circle>
+<circle cx="223.42105263157896" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=4, y=100</title></circle>
+<circle cx="267.89473684210526" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=5, y=100</title></circle>
+<circle cx="312.36842105263156" cy="108.77539062500057" r="4" fill="#1565c0"><title>Pixel equality: x=6, y=99.998291</title></circle>
+<circle cx="356.8421052631579" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=7, y=100</title></circle>
+<circle cx="401.3157894736842" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=8, y=100</title></circle>
+<circle cx="445.7894736842105" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=9, y=100</title></circle>
+<circle cx="490.2631578947368" cy="110.17187500000063" r="4" fill="#1565c0"><title>Pixel equality: x=10, y=99.998047</title></circle>
+<circle cx="534.7368421052631" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=11, y=100</title></circle>
+<circle cx="579.2105263157895" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=12, y=100</title></circle>
+<circle cx="623.6842105263158" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=13, y=100</title></circle>
+<circle cx="668.1578947368421" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=14, y=100</title></circle>
+<circle cx="712.6315789473684" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=15, y=100</title></circle>
+<circle cx="757.1052631578947" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=16, y=100</title></circle>
+<circle cx="801.578947368421" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=17, y=100</title></circle>
+<circle cx="846.0526315789474" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=18, y=100</title></circle>
+<circle cx="890.5263157894736" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=19, y=100</title></circle>
+<circle cx="935.0" cy="99.0" r="4" fill="#1565c0"><title>Pixel equality: x=20, y=100</title></circle>
+<line x1="90.0" y1="469" x2="109.0" y2="469" stroke="#1565c0" stroke-width="4"/>
+<text x="115.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Pixel equality</text>
+<polyline fill="none" stroke="#008477" stroke-width="2.5" points="90.000,297.600 134.474,187.305 178.947,99.000 223.421,99.000 267.895,99.000 312.368,228.070 356.842,99.000 401.316,99.000 445.789,99.000 490.263,208.495 534.737,99.000 579.211,99.000 623.684,99.000 668.158,99.000 712.632,99.000 757.105,99.000 801.579,99.000 846.053,99.000 890.526,99.000 935.000,99.000"/>
+<circle cx="90.0" cy="297.59961807762306" r="4" fill="#008477"><title>Prediction IoU: x=1, y=99.96528</title></circle>
+<circle cx="134.4736842105263" cy="187.30469973320012" r="4" fill="#008477"><title>Prediction IoU: x=2, y=99.984562</title></circle>
+<circle cx="178.94736842105263" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=3, y=100</title></circle>
+<circle cx="223.42105263157896" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=4, y=100</title></circle>
+<circle cx="267.89473684210526" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=5, y=100</title></circle>
+<circle cx="312.36842105263156" cy="228.06969247631474" r="4" fill="#008477"><title>Prediction IoU: x=6, y=99.977435</title></circle>
+<circle cx="356.8421052631579" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=7, y=100</title></circle>
+<circle cx="401.3157894736842" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=8, y=100</title></circle>
+<circle cx="445.7894736842105" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=9, y=100</title></circle>
+<circle cx="490.2631578947368" cy="208.49464012250016" r="4" fill="#008477"><title>Prediction IoU: x=10, y=99.980858</title></circle>
+<circle cx="534.7368421052631" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=11, y=100</title></circle>
+<circle cx="579.2105263157895" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=12, y=100</title></circle>
+<circle cx="623.6842105263158" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=13, y=100</title></circle>
+<circle cx="668.1578947368421" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=14, y=100</title></circle>
+<circle cx="712.6315789473684" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=15, y=100</title></circle>
+<circle cx="757.1052631578947" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=16, y=100</title></circle>
+<circle cx="801.578947368421" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=17, y=100</title></circle>
+<circle cx="846.0526315789474" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=18, y=100</title></circle>
+<circle cx="890.5263157894736" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=19, y=100</title></circle>
+<circle cx="935.0" cy="99.0" r="4" fill="#008477"><title>Prediction IoU: x=20, y=100</title></circle>
+<line x1="510.0" y1="469" x2="529.0" y2="469" stroke="#008477" stroke-width="4"/>
+<text x="535.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Prediction IoU</text>
+<text x="36" y="510" font-size="12" text-anchor="start" fill="#425770" font-weight="400">Source: original onnx_verification.csv; PyTorch CUDA vs. ONNX Runtime CPU</text>
+</svg>

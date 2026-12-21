@@ -1,0 +1,195 @@
+experiment,split,unit,aggregation,metric,value,original_source,notes
+Smoke,val,original_image,framework_reported_epoch_metric,recorded_epochs,1,runs/visa_pcb_smoke_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Smoke,val,original_image,framework_reported_epoch_metric,best_epoch_by_val_miou,1,runs/visa_pcb_smoke_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Smoke,val,original_image,framework_reported_epoch_metric,best_val_miou,0.49968,runs/visa_pcb_smoke_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Smoke,val,original_image,framework_reported_epoch_metric,last_val_miou,0.49968,runs/visa_pcb_smoke_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Smoke,val,original_image,framework_reported_epoch_metric,last_val_pixel_accuracy,0.99937,runs/visa_pcb_smoke_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Overfit,debug_train_reuse_as_val,original_image,framework_reported_epoch_metric,recorded_epochs,100,runs/visa_overfit_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Overfit,debug_train_reuse_as_val,original_image,framework_reported_epoch_metric,best_epoch_by_val_miou,81,runs/visa_overfit_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Overfit,debug_train_reuse_as_val,original_image,framework_reported_epoch_metric,best_val_miou,0.86733,runs/visa_overfit_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Overfit,debug_train_reuse_as_val,original_image,framework_reported_epoch_metric,last_val_miou,0.86449,runs/visa_overfit_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Overfit,debug_train_reuse_as_val,original_image,framework_reported_epoch_metric,last_val_pixel_accuracy,0.99519,runs/visa_overfit_test/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Baseline,val,original_image,framework_reported_epoch_metric,recorded_epochs,21,runs/YOLO26n_VisA_PCB/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Baseline,val,original_image,framework_reported_epoch_metric,best_epoch_by_val_miou,1,runs/YOLO26n_VisA_PCB/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Baseline,val,original_image,framework_reported_epoch_metric,best_val_miou,0.49968,runs/YOLO26n_VisA_PCB/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Baseline,val,original_image,framework_reported_epoch_metric,last_val_miou,0.49968,runs/YOLO26n_VisA_PCB/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Baseline,val,original_image,framework_reported_epoch_metric,last_val_pixel_accuracy,0.99937,runs/YOLO26n_VisA_PCB/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Balanced,val,original_image,framework_reported_epoch_metric,recorded_epochs,100,runs/YOLO26n_VisA_PCB_Balanced/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Balanced,val,original_image,framework_reported_epoch_metric,best_epoch_by_val_miou,66,runs/YOLO26n_VisA_PCB_Balanced/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Balanced,val,original_image,framework_reported_epoch_metric,best_val_miou,0.78777,runs/YOLO26n_VisA_PCB_Balanced/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Balanced,val,original_image,framework_reported_epoch_metric,last_val_miou,0.76142,runs/YOLO26n_VisA_PCB_Balanced/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Balanced,val,original_image,framework_reported_epoch_metric,last_val_pixel_accuracy,0.99963,runs/YOLO26n_VisA_PCB_Balanced/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted05,val,original_image,framework_reported_epoch_metric,recorded_epochs,100,runs/YOLO26n_VisA_PCB_Weighted_05/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted05,val,original_image,framework_reported_epoch_metric,best_epoch_by_val_miou,82,runs/YOLO26n_VisA_PCB_Weighted_05/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted05,val,original_image,framework_reported_epoch_metric,best_val_miou,0.80076,runs/YOLO26n_VisA_PCB_Weighted_05/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted05,val,original_image,framework_reported_epoch_metric,last_val_miou,0.75404,runs/YOLO26n_VisA_PCB_Weighted_05/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted05,val,original_image,framework_reported_epoch_metric,last_val_pixel_accuracy,0.99964,runs/YOLO26n_VisA_PCB_Weighted_05/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted10,val,original_image,framework_reported_epoch_metric,recorded_epochs,100,runs/YOLO26n_VisA_PCB_Weighted_10/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted10,val,original_image,framework_reported_epoch_metric,best_epoch_by_val_miou,86,runs/YOLO26n_VisA_PCB_Weighted_10/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted10,val,original_image,framework_reported_epoch_metric,best_val_miou,0.82988,runs/YOLO26n_VisA_PCB_Weighted_10/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted10,val,original_image,framework_reported_epoch_metric,last_val_miou,0.82118,runs/YOLO26n_VisA_PCB_Weighted_10/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Weighted10,val,original_image,framework_reported_epoch_metric,last_val_pixel_accuracy,0.99973,runs/YOLO26n_VisA_PCB_Weighted_10/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Patch640,val,patch,framework_reported_epoch_metric,recorded_epochs,72,runs/YOLO26n_VisA_PCB_Patch640/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Patch640,val,patch,framework_reported_epoch_metric,best_epoch_by_val_miou,32,runs/YOLO26n_VisA_PCB_Patch640/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Patch640,val,patch,framework_reported_epoch_metric,best_val_miou,0.83262,runs/YOLO26n_VisA_PCB_Patch640/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Patch640,val,patch,framework_reported_epoch_metric,last_val_miou,0.80931,runs/YOLO26n_VisA_PCB_Patch640/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Patch640,val,patch,framework_reported_epoch_metric,last_val_pixel_accuracy,0.99967,runs/YOLO26n_VisA_PCB_Patch640/results.csv,Historical training series; best mIoU is the maximum recorded row.
+Data split,test,original_image,record_count,anomaly_images,160,visa_source/spot-diff/split_csv/2cls_highshot.csv,"PCB1–4, split reconstructed with original grouping, seed and validation rounding."
+Data split,test,original_image,record_count,normal_images,1606,visa_source/spot-diff/split_csv/2cls_highshot.csv,"PCB1–4, split reconstructed with original grouping, seed and validation rounding."
+Data split,train,original_image,record_count,anomaly_images,216,visa_source/spot-diff/split_csv/2cls_highshot.csv,"PCB1–4, split reconstructed with original grouping, seed and validation rounding."
+Data split,train,original_image,record_count,normal_images,2170,visa_source/spot-diff/split_csv/2cls_highshot.csv,"PCB1–4, split reconstructed with original grouping, seed and validation rounding."
+Data split,val,original_image,record_count,anomaly_images,24,visa_source/spot-diff/split_csv/2cls_highshot.csv,"PCB1–4, split reconstructed with original grouping, seed and validation rounding."
+Data split,val,original_image,record_count,normal_images,240,visa_source/spot-diff/split_csv/2cls_highshot.csv,"PCB1–4, split reconstructed with original grouping, seed and validation rounding."
+Patch640 dataset,train,patch,record_count,negative_patches,737,datasets/visa_pcb_patch640/patch_manifest.csv,Original patch manifest.
+Patch640 dataset,train,patch,record_count,positive_patches,737,datasets/visa_pcb_patch640/patch_manifest.csv,Original patch manifest.
+Patch640 dataset,val,patch,record_count,negative_patches,1504,datasets/visa_pcb_patch640/patch_manifest.csv,Original patch manifest.
+Patch640 dataset,val,patch,record_count,positive_patches,80,datasets/visa_pcb_patch640/patch_manifest.csv,Original patch manifest.
+Full1024,val,original_image,pooled_pixel_confusion,Defect_IoU,0.6399978732077344,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Precision,0.8147330896620189,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Recall,0.7490023147956093,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Dice,0.7804862233826415,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,mIoU,0.8198707140721926,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TP,180553,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FP,41057,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FN,60505,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TN,395936477,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,per_image_time_summary,Mean_Time_ms,17.830417047000743,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,per_image_time_summary,P95_Time_ms,21.44832500780467,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7058220542051071,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Precision,0.7681425109959995,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Recall,0.8969044794198906,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Dice,0.827544763494117,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,mIoU,0.8527972500103115,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TP,216206,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FP,65260,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FN,24852,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TN,395912274,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,per_image_time_summary,Mean_Time_ms,64.06273522963713,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,per_image_time_summary,P95_Time_ms,74.1170249908464,runs/visa_patch_comparison/comparison_summary.csv,Overall; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Defect_IoU,0.46537235583888725,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Precision,0.8313346561987748,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Recall,0.5138925923950722,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Dice,0.63515918528772,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,mIoU,0.7326303482555364,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TP,9636,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FP,1955,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FN,9115,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TN,99129774,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Defect_IoU,0.5663151036364377,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Precision,0.7054735453761477,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Recall,0.7416671110874087,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Dice,0.7231177204658902,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,mIoU,0.7831038380389459,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TP,13907,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FP,5806,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FN,4844,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TN,99125923,runs/visa_patch_comparison/comparison_summary.csv,pcb1; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Defect_IoU,0.6406710496486058,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Precision,0.6940322071360909,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Recall,0.8928506950713125,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Dice,0.780986596656073,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,mIoU,0.8202795633500883,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TP,19782,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FP,8721,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FN,2374,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TN,99119603,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Defect_IoU,0.6630154849225753,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Precision,0.7047856672557785,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Recall,0.9179454775230186,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Dice,0.7973653774528061,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,mIoU,0.8314556039301031,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TP,20338,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FP,8519,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FN,1818,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TN,99119805,runs/visa_patch_comparison/comparison_summary.csv,pcb2; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Defect_IoU,0.1659410448953507,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Precision,0.7486934582807712,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Recall,0.17572912040268174,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Dice,0.28464740240831776,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,mIoU,0.582759512972343,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TP,8309,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FP,2789,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FN,38974,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TN,98918248,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Defect_IoU,0.584867106165916,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Precision,0.6648975854584915,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Recall,0.8293255504092379,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Dice,0.7380645404154001,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,mIoU,0.7922928816423476,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TP,39213,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FP,19763,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FN,8070,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TN,98901274,runs/visa_patch_comparison/comparison_summary.csv,pcb3; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7914551701208024,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Precision,0.8380922203053668,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Recall,0.9343093387759374,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,Dice,0.8835891439777782,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,mIoU,0.8955371420969707,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TP,142826,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FP,27592,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,FN,10042,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,pooled_pixel_confusion,TN,98768852,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7756357313627472,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Precision,0.820768169273229,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Recall,0.9337990946437449,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,Dice,0.8736428510226814,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,mIoU,0.887608911952348,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TP,142748,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FP,31172,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,FN,10120,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Patch640,val,original_image,pooled_pixel_confusion,TN,98765272,runs/visa_patch_comparison/comparison_summary.csv,pcb4; Patch640 reference vote threshold 0.50.
+Full1024,val,original_image,unweighted_per_image_mean,Defect_IoU,0.04718806775783172,runs/visa_patch_comparison/per_image_metrics.csv,Includes empty-union rows with recorded zero IoU.
+Patch640,val,original_image,unweighted_per_image_mean,Defect_IoU,0.05706411495721938,runs/visa_patch_comparison/per_image_metrics.csv,Includes empty-union rows with recorded zero IoU.
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7037854674205305,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.4
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Precision,0.7649526286588663,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.4
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Recall,0.8979747612607755,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.4
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Dice,0.82614329195569,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.4
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7051379405869604,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.45
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Precision,0.7668623156044205,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.45
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Recall,0.8975474782002671,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.45
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Dice,0.8270743660119726,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.45
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7058220542051071,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.5
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Precision,0.7681425109959995,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.5
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Recall,0.8969044794198906,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.5
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Dice,0.827544763494117,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.5
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7065779361990876,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.55
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Precision,0.7694592332757607,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.55
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Recall,0.8963320030863942,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.55
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Dice,0.8280640704552727,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.55
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7062917603768705,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.6
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Precision,0.770106121341705,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.6
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Recall,0.8949962249749023,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.6
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Dice,0.8278675157182628,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.6
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7039538201675987,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.65
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Precision,0.7707572476649106,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.65
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Recall,0.8903749305146479,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.65
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Dice,0.8262592704517763,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.65
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Defect_IoU,0.7014572523953257,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.7
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Precision,0.7718052334731,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.7
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Recall,0.8850027794140829,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.7
+Patch640 sweep,val,original_image,pooled_pixel_confusion,Dice,0.8245370271957269,runs/visa_patch_comparison/threshold_search/threshold_overall.csv,vote threshold=0.7
+PT vs ONNX,val,patch,unweighted_per_patch_mean,Agreement,0.99999658203125,deployment/validation/onnx_verification.csv,20 sampled validation patches.
+PT vs ONNX,val,patch,unweighted_per_patch_mean,Prediction_IoU,0.9999540674256635,deployment/validation/onnx_verification.csv,20 sampled validation patches.
+PT vs ONNX,val,patch,unweighted_per_patch_mean,PT_GT_IoU,0.7977910411902452,deployment/validation/onnx_verification.csv,20 sampled validation patches.
+PT vs ONNX,val,patch,unweighted_per_patch_mean,ONNX_GT_IoU,0.7977707039972329,deployment/validation/onnx_verification.csv,20 sampled validation patches.
+PT vs ONNX,val,patch,minimum,Agreement,0.99998046875,deployment/validation/onnx_verification.csv,20 sampled validation patches.
+PT vs ONNX,val,patch,unweighted_per_patch_mean,Absolute GT IoU difference,2.033719301230974e-05,deployment/validation/onnx_verification.csv,20 sampled validation patches.
+Defect area,val,original_image,per_image_gt_area,positive_images,6,runs/visa_patch_comparison/per_image_metrics.csv,pcb1; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,min_positive_pixels,1661,runs/visa_patch_comparison/per_image_metrics.csv,pcb1; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,median_positive_pixels,2510.0,runs/visa_patch_comparison/per_image_metrics.csv,pcb1; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,max_positive_pixels,6268,runs/visa_patch_comparison/per_image_metrics.csv,pcb1; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,positive_images,6,runs/visa_patch_comparison/per_image_metrics.csv,pcb2; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,min_positive_pixels,1288,runs/visa_patch_comparison/per_image_metrics.csv,pcb2; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,median_positive_pixels,4101.0,runs/visa_patch_comparison/per_image_metrics.csv,pcb2; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,max_positive_pixels,5649,runs/visa_patch_comparison/per_image_metrics.csv,pcb2; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,positive_images,6,runs/visa_patch_comparison/per_image_metrics.csv,pcb3; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,min_positive_pixels,1665,runs/visa_patch_comparison/per_image_metrics.csv,pcb3; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,median_positive_pixels,3258.0,runs/visa_patch_comparison/per_image_metrics.csv,pcb3; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,max_positive_pixels,32315,runs/visa_patch_comparison/per_image_metrics.csv,pcb3; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,positive_images,6,runs/visa_patch_comparison/per_image_metrics.csv,pcb4; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,min_positive_pixels,1247,runs/visa_patch_comparison/per_image_metrics.csv,pcb4; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,median_positive_pixels,32007.0,runs/visa_patch_comparison/per_image_metrics.csv,pcb4; sum TP + FN; excludes zero for area extrema and median.
+Defect area,val,original_image,per_image_gt_area,max_positive_pixels,39962,runs/visa_patch_comparison/per_image_metrics.csv,pcb4; sum TP + FN; excludes zero for area extrema and median.
+Defect pixel statistics,val,original_image,pooled_pixels,defect_pixels,241058,runs/visa_patch_comparison/per_image_metrics.csv,Full1024 rows represent one observation per validation image.
+Defect pixel statistics,val,original_image,pooled_pixels,all_pixels,396218592,runs/visa_patch_comparison/per_image_metrics.csv,Full1024 rows represent one observation per validation image.
+Defect pixel statistics,val,original_image,pooled_pixels,defect_pixel_fraction,0.0006083964883707426,runs/visa_patch_comparison/per_image_metrics.csv,Full1024 rows represent one observation per validation image.

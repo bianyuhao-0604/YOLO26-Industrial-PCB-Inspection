@@ -1,0 +1,3 @@
+# Constraints for the original desktop environment; install a verified build first.
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126

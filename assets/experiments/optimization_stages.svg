@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 530" role="img" font-family="Arial, sans-serif"><title>Peak Validation mIoU Across Development Stages</title><desc>Staged comparisons; Patch640 uses a different evaluation unit.. Source: original runs/*/results.csv; maximum recorded metrics/mIoU per run</desc>
+<rect width="970" height="530" fill="white"/>
+<text x="36" y="39" font-size="27" text-anchor="start" fill="#26354a" font-weight="700">Peak Validation mIoU Across Development Stages</text>
+<text x="36" y="68" font-size="14" text-anchor="start" fill="#26354a" font-weight="400">Staged comparisons; Patch640 uses a different evaluation unit.</text>
+<line x1="90" y1="385.0" x2="935" y2="385.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="390.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0</text>
+<line x1="90" y1="327.8" x2="935" y2="327.8" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="332.8" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.2</text>
+<line x1="90" y1="270.6" x2="935" y2="270.6" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="275.6" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.4</text>
+<line x1="90" y1="213.4" x2="935" y2="213.4" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="218.4" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.6</text>
+<line x1="90" y1="156.2" x2="935" y2="156.2" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="161.2" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.8</text>
+<line x1="90" y1="99.0" x2="935" y2="99.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="104.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">1</text>
+<line x1="90" y1="99" x2="90" y2="385" stroke="#486078" stroke-width="1"/>
+<line x1="90" y1="385" x2="935" y2="385" stroke="#486078" stroke-width="1"/>
+<text x="512.5" y="440" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Experiment stage</text>
+<g transform="translate(26 242.0) rotate(-90)"><text x="0" y="0" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Peak framework mIoU (0–1)</text></g>
+<line x1="174.5" y1="385" x2="174.5" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="174.5" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">Baseline</text>
+<line x1="343.5" y1="385" x2="343.5" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="343.5" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">Balanced</text>
+<line x1="512.5" y1="385" x2="512.5" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="512.5" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">Weighted05</text>
+<line x1="681.5" y1="385" x2="681.5" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="681.5" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">Weighted10</text>
+<line x1="850.5" y1="385" x2="850.5" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="850.5" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">Patch640</text>
+<rect x="121.6875" y="242.09152" width="49.8125" height="142.90848" fill="#1565c0"><title>Original-image validation: 0.49968</title></rect>
+<rect x="290.6875" y="159.69778" width="49.8125" height="225.30222" fill="#1565c0"><title>Original-image validation: 0.78777</title></rect>
+<rect x="459.6875" y="155.98264" width="49.8125" height="229.01736" fill="#1565c0"><title>Original-image validation: 0.80076</title></rect>
+<rect x="628.6875" y="147.65432" width="49.8125" height="237.34568" fill="#1565c0"><title>Original-image validation: 0.82988</title></rect>
+<line x1="90.0" y1="469" x2="109.0" y2="469" stroke="#1565c0" stroke-width="4"/>
+<text x="115.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Original-image validation</text>
+<rect x="850.5" y="146.87068" width="53" height="238.12932" fill="#008477"><title>Patch validation: 0.83262</title></rect>
+<line x1="510.0" y1="469" x2="529.0" y2="469" stroke="#008477" stroke-width="4"/>
+<text x="535.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Patch validation</text>
+<text x="36" y="510" font-size="12" text-anchor="start" fill="#425770" font-weight="400">Source: original runs/*/results.csv; maximum recorded metrics/mIoU per run</text>
+</svg>

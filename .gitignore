@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.log
+*.zip
+*.tar*
+.env
+data/
+datasets/
+runs/
+weights/

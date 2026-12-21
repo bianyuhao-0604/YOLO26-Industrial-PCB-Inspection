@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 530" role="img" font-family="Arial, sans-serif"><title>Defect IoU by PCB Type</title><desc>Original-image validation; pooled pixels within each PCB type.. Source: original comparison_summary.csv; Patch640 vote threshold 0.50</desc>
+<rect width="970" height="530" fill="white"/>
+<text x="36" y="39" font-size="27" text-anchor="start" fill="#26354a" font-weight="700">Defect IoU by PCB Type</text>
+<text x="36" y="68" font-size="14" text-anchor="start" fill="#26354a" font-weight="400">Original-image validation; pooled pixels within each PCB type.</text>
+<line x1="90" y1="385.0" x2="935" y2="385.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="390.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0</text>
+<line x1="90" y1="327.8" x2="935" y2="327.8" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="332.8" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.2</text>
+<line x1="90" y1="270.6" x2="935" y2="270.6" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="275.6" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.4</text>
+<line x1="90" y1="213.4" x2="935" y2="213.4" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="218.4" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.6</text>
+<line x1="90" y1="156.2" x2="935" y2="156.2" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="161.2" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.8</text>
+<line x1="90" y1="99.0" x2="935" y2="99.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="104.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">1</text>
+<line x1="90" y1="99" x2="90" y2="385" stroke="#486078" stroke-width="1"/>
+<line x1="90" y1="385" x2="935" y2="385" stroke="#486078" stroke-width="1"/>
+<text x="512.5" y="440" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">PCB type</text>
+<g transform="translate(26 242.0) rotate(-90)"><text x="0" y="0" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Defect IoU (0–1)</text></g>
+<line x1="195.625" y1="385" x2="195.625" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="195.625" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">PCB1</text>
+<line x1="406.875" y1="385" x2="406.875" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="406.875" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">PCB2</text>
+<line x1="618.125" y1="385" x2="618.125" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="618.125" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">PCB3</text>
+<line x1="829.375" y1="385" x2="829.375" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="829.375" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">PCB4</text>
+<rect x="142.8125" y="251.90350623007825" width="49.8125" height="133.09649376992175" fill="#1565c0"><title>Full1024: 0.465372</title></rect>
+<rect x="354.0625" y="201.76807980049875" width="49.8125" height="183.23192019950125" fill="#1565c0"><title>Full1024: 0.640671</title></rect>
+<rect x="565.3125" y="337.5408611599297" width="49.8125" height="47.459138840070295" fill="#1565c0"><title>Full1024: 0.165941</title></rect>
+<rect x="776.5625" y="158.64382134545053" width="49.8125" height="226.35617865454947" fill="#1565c0"><title>Full1024: 0.791455</title></rect>
+<line x1="90.0" y1="469" x2="109.0" y2="469" stroke="#1565c0" stroke-width="4"/>
+<text x="115.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Full1024</text>
+<rect x="195.625" y="223.03388035997884" width="49.8125" height="161.96611964002116" fill="#008477"><title>Patch640: 0.566315</title></rect>
+<rect x="406.875" y="195.37757131214346" width="49.8125" height="189.62242868785654" fill="#008477"><title>Patch640: 0.663015</title></rect>
+<rect x="618.125" y="217.72800763654803" width="49.8125" height="167.27199236345197" fill="#008477"><title>Patch640: 0.584867</title></rect>
+<rect x="829.375" y="163.1681808302543" width="49.8125" height="221.8318191697457" fill="#008477"><title>Patch640: 0.775636</title></rect>
+<line x1="510.0" y1="469" x2="529.0" y2="469" stroke="#008477" stroke-width="4"/>
+<text x="535.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Patch640</text>
+<text x="36" y="510" font-size="12" text-anchor="start" fill="#425770" font-weight="400">Source: original comparison_summary.csv; Patch640 vote threshold 0.50</text>
+</svg>

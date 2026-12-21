@@ -1,0 +1,7 @@
+# Independent CPU tooling; no model framework, VisA or CUDA required.
+numpy>=1.26,<3
+Pillow>=10,<14
+pytest>=8,<10
+ruff==0.17.7
+onnx>=1.17,<2
+opencv-python-headless>=4.9,<6

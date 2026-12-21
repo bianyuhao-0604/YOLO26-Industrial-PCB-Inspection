@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 530" role="img" font-family="Arial, sans-serif"><title>Patch640 Vote Threshold on Original-Image Validation</title><desc>Hann-weighted class votes. Curves use pooled validation pixels.. Source: original threshold_overall.csv; highest validation defect IoU at 0.55</desc>
+<rect width="970" height="530" fill="white"/>
+<text x="36" y="39" font-size="27" text-anchor="start" fill="#26354a" font-weight="700">Patch640 Vote Threshold on Original-Image Validation</text>
+<text x="36" y="68" font-size="14" text-anchor="start" fill="#26354a" font-weight="400">Hann-weighted class votes. Curves use pooled validation pixels.</text>
+<line x1="90" y1="385.0" x2="935" y2="385.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="390.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.65</text>
+<line x1="90" y1="327.80000000000007" x2="935" y2="327.80000000000007" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="332.80000000000007" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.71</text>
+<line x1="90" y1="270.59999999999997" x2="935" y2="270.59999999999997" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="275.59999999999997" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.77</text>
+<line x1="90" y1="213.4" x2="935" y2="213.4" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="218.4" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.83</text>
+<line x1="90" y1="156.20000000000005" x2="935" y2="156.20000000000005" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="161.20000000000005" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.89</text>
+<line x1="90" y1="99.0" x2="935" y2="99.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="104.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.95</text>
+<line x1="90" y1="99" x2="90" y2="385" stroke="#486078" stroke-width="1"/>
+<line x1="90" y1="385" x2="935" y2="385" stroke="#486078" stroke-width="1"/>
+<text x="512.5" y="440" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Vote threshold (0–1)</text>
+<g transform="translate(26 242.0) rotate(-90)"><text x="0" y="0" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Segmentation metric (0–1)</text></g>
+<line x1="90.0" y1="385" x2="90.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="90.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">0.4</text>
+<line x1="259.0" y1="385" x2="259.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="259.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">0.46</text>
+<line x1="428.00000000000006" y1="385" x2="428.00000000000006" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="428.00000000000006" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">0.52</text>
+<line x1="596.9999999999999" y1="385" x2="596.9999999999999" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="596.9999999999999" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">0.58</text>
+<line x1="765.9999999999998" y1="385" x2="765.9999999999998" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="765.9999999999998" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">0.64</text>
+<line x1="935.0" y1="385" x2="935.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="935.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">0.7</text>
+<polyline fill="none" stroke="#1565c0" stroke-width="2.5" points="90.000,333.725 230.833,332.435 371.667,331.783 512.500,331.062 653.333,331.335 794.167,333.564 935.000,335.944"/>
+<circle cx="90.0" cy="333.7245210590943" r="4" fill="#1565c0"><title>Defect_IoU: x=0.4, y=0.70378547</title></circle>
+<circle cx="230.83333333333334" cy="332.4351633070977" r="4" fill="#1565c0"><title>Defect_IoU: x=0.45, y=0.70513794</title></circle>
+<circle cx="371.6666666666667" cy="331.7829749911312" r="4" fill="#1565c0"><title>Defect_IoU: x=0.5, y=0.70582205</title></circle>
+<circle cx="512.5000000000001" cy="331.06236749020314" r="4" fill="#1565c0"><title>Defect_IoU: x=0.55, y=0.70657794</title></circle>
+<circle cx="653.3333333333334" cy="331.3351884407168" r="4" fill="#1565c0"><title>Defect_IoU: x=0.6, y=0.70629176</title></circle>
+<circle cx="794.1666666666669" cy="333.56402477355596" r="4" fill="#1565c0"><title>Defect_IoU: x=0.65, y=0.70395382</title></circle>
+<circle cx="935.0" cy="335.94408604978946" r="4" fill="#1565c0"><title>Defect_IoU: x=0.7, y=0.70145725</title></circle>
+<line x1="90.0" y1="469" x2="109.0" y2="469" stroke="#1565c0" stroke-width="4"/>
+<text x="115.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Defect_IoU</text>
+<polyline fill="none" stroke="#008477" stroke-width="2.5" points="90.000,217.077 230.833,216.189 371.667,215.741 512.500,215.246 653.333,215.433 794.167,216.966 935.000,218.608"/>
+<circle cx="90.0" cy="217.0767283355755" r="4" fill="#008477"><title>Dice: x=0.4, y=0.82614329</title></circle>
+<circle cx="230.83333333333334" cy="216.18910440191945" r="4" fill="#008477"><title>Dice: x=0.45, y=0.82707437</title></circle>
+<circle cx="371.6666666666667" cy="215.74065880227514" r="4" fill="#008477"><title>Dice: x=0.5, y=0.82754476</title></circle>
+<circle cx="512.5000000000001" cy="215.2455861659733" r="4" fill="#008477"><title>Dice: x=0.55, y=0.82806407</title></circle>
+<circle cx="653.3333333333334" cy="215.43296834858947" r="4" fill="#008477"><title>Dice: x=0.6, y=0.82786752</title></circle>
+<circle cx="794.1666666666669" cy="216.9661621693066" r="4" fill="#008477"><title>Dice: x=0.65, y=0.82625927</title></circle>
+<circle cx="935.0" cy="218.60803407340705" r="4" fill="#008477"><title>Dice: x=0.7, y=0.82453703</title></circle>
+<line x1="300.0" y1="469" x2="319.0" y2="469" stroke="#008477" stroke-width="4"/>
+<text x="325.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Dice</text>
+<polyline fill="none" stroke="#d37418" stroke-width="2.5" points="90.000,275.412 230.833,273.591 371.667,272.371 512.500,271.116 653.333,270.499 794.167,269.878 935.000,268.879"/>
+<circle cx="90.0" cy="275.4118273452142" r="4" fill="#d37418"><title>Precision: x=0.4, y=0.76495263</title></circle>
+<circle cx="230.83333333333334" cy="273.5912591237858" r="4" fill="#d37418"><title>Precision: x=0.45, y=0.76686232</title></circle>
+<circle cx="371.6666666666667" cy="272.3708061838138" r="4" fill="#d37418"><title>Precision: x=0.5, y=0.76814251</title></circle>
+<circle cx="512.5000000000001" cy="271.1155309437748" r="4" fill="#d37418"><title>Precision: x=0.55, y=0.76945923</title></circle>
+<circle cx="653.3333333333334" cy="270.4988309875746" r="4" fill="#d37418"><title>Precision: x=0.6, y=0.77010612</title></circle>
+<circle cx="794.1666666666669" cy="269.8780905594519" r="4" fill="#d37418"><title>Precision: x=0.65, y=0.77075725</title></circle>
+<circle cx="935.0" cy="268.87901075564463" r="4" fill="#d37418"><title>Precision: x=0.7, y=0.77180523</title></circle>
+<line x1="510.0" y1="469" x2="529.0" y2="469" stroke="#d37418" stroke-width="4"/>
+<text x="535.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Precision</text>
+<polyline fill="none" stroke="#7854af" stroke-width="2.5" points="90.000,148.597 230.833,149.005 371.667,149.618 512.500,150.163 653.333,151.437 794.167,155.843 935.000,160.964"/>
+<circle cx="90.0" cy="148.59739426472737" r="4" fill="#7854af"><title>Recall: x=0.4, y=0.89797476</title></circle>
+<circle cx="230.83333333333334" cy="149.0047374490786" r="4" fill="#7854af"><title>Recall: x=0.45, y=0.89754748</title></circle>
+<circle cx="371.6666666666667" cy="149.61772961970425" r="4" fill="#7854af"><title>Recall: x=0.5, y=0.89690448</title></circle>
+<circle cx="512.5000000000001" cy="150.16349039097088" r="4" fill="#7854af"><title>Recall: x=0.55, y=0.896332</title></circle>
+<circle cx="653.3333333333334" cy="151.43693219059315" r="4" fill="#7854af"><title>Recall: x=0.6, y=0.89499622</title></circle>
+<circle cx="794.1666666666669" cy="155.84256624270233" r="4" fill="#7854af"><title>Recall: x=0.65, y=0.89037493</title></circle>
+<circle cx="935.0" cy="160.9640169585743" r="4" fill="#7854af"><title>Recall: x=0.7, y=0.88500278</title></circle>
+<line x1="720.0" y1="469" x2="739.0" y2="469" stroke="#7854af" stroke-width="4"/>
+<text x="745.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Recall</text>
+<text x="36" y="510" font-size="12" text-anchor="start" fill="#425770" font-weight="400">Source: original threshold_overall.csv; highest validation defect IoU at 0.55</text>
+</svg>

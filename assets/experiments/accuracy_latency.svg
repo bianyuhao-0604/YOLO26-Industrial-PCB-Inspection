@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 530" role="img" font-family="Arial, sans-serif"><title>Defect IoU vs. Recorded Mean Latency</title><desc>RTX 4060 Laptop GPU validation run; Patch timing also includes fusion-score I/O.. Source: original comparison_summary.csv; Patch640 vote threshold 0.50</desc>
+<rect width="970" height="530" fill="white"/>
+<text x="36" y="39" font-size="27" text-anchor="start" fill="#26354a" font-weight="700">Defect IoU vs. Recorded Mean Latency</text>
+<text x="36" y="68" font-size="14" text-anchor="start" fill="#26354a" font-weight="400">RTX 4060 Laptop GPU validation run; Patch timing also includes fusion-score I/O.</text>
+<line x1="90" y1="385.0" x2="935" y2="385.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="390.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.5</text>
+<line x1="90" y1="327.79999999999995" x2="935" y2="327.79999999999995" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="332.79999999999995" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.56</text>
+<line x1="90" y1="270.6" x2="935" y2="270.6" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="275.6" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.62</text>
+<line x1="90" y1="213.39999999999998" x2="935" y2="213.39999999999998" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="218.39999999999998" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.68</text>
+<line x1="90" y1="156.20000000000005" x2="935" y2="156.20000000000005" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="161.20000000000005" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.74</text>
+<line x1="90" y1="99.0" x2="935" y2="99.0" stroke="#dbe4ed" stroke-width="1"/>
+<text x="78" y="104.0" font-size="13" text-anchor="end" fill="#26354a" font-weight="400">0.8</text>
+<line x1="90" y1="99" x2="90" y2="385" stroke="#486078" stroke-width="1"/>
+<line x1="90" y1="385" x2="935" y2="385" stroke="#486078" stroke-width="1"/>
+<text x="512.5" y="440" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Recorded mean wall time (ms/image)</text>
+<g transform="translate(26 242.0) rotate(-90)"><text x="0" y="0" font-size="15" text-anchor="middle" fill="#26354a" font-weight="400">Pooled defect IoU (0–1)</text></g>
+<line x1="90.0" y1="385" x2="90.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="90.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">0</text>
+<line x1="259.0" y1="385" x2="259.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="259.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">16</text>
+<line x1="428.0" y1="385" x2="428.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="428.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">32</text>
+<line x1="597.0" y1="385" x2="597.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="597.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">48</text>
+<line x1="766.0" y1="385" x2="766.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="766.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">64</text>
+<line x1="935.0" y1="385" x2="935.0" y2="390" stroke="#486078" stroke-width="1"/>
+<text x="935.0" y="405" font-size="13" text-anchor="middle" fill="#26354a" font-weight="400">80</text>
+<circle cx="278.33378005894536" cy="251.53536087529324" r="4" fill="#1565c0"><title>Full1024: x=17.8304, y=0.63999787</title></circle>
+<line x1="90.0" y1="469" x2="109.0" y2="469" stroke="#1565c0" stroke-width="4"/>
+<text x="115.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Full1024</text>
+<circle cx="766.6626408630422" cy="188.78297499113123" r="4" fill="#008477"><title>Patch640: x=64.0627, y=0.70582205</title></circle>
+<line x1="510.0" y1="469" x2="529.0" y2="469" stroke="#008477" stroke-width="4"/>
+<text x="535.0" y="474" font-size="12" text-anchor="start" fill="#26354a" font-weight="400">Patch640</text>
+<text x="36" y="510" font-size="12" text-anchor="start" fill="#425770" font-weight="400">Source: original comparison_summary.csv; Patch640 vote threshold 0.50</text>
+</svg>

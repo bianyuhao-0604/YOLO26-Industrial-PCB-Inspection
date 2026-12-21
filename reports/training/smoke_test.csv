@@ -1,0 +1,2 @@
+epoch,time,train/ce_loss,train/dice_loss,train/aux_loss,metrics/mIoU,metrics/pixel_acc,val/ce_loss,val/dice_loss,val/aux_loss,lr/pg0,lr/pg1,lr/pg2
+1,83.9501,0.09829,0.50204,0.03412,0.49968,0.99937,0.00814,0.30424,0,0.001667,0.001667,0.001667

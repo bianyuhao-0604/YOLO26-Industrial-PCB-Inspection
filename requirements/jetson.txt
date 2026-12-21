@@ -1,0 +1,2 @@
+# Deployment is planned. No validated Jetson architecture / JetPack tuple.
+# Install a vendor-compatible PyTorch/vision and TensorRT stack once selected.
