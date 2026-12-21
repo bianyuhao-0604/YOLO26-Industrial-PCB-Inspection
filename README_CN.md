@@ -31,22 +31,32 @@ Patch640 使用 640×640 窗口和 480 像素步长，末窗对齐图像边界�
 
 ## 主要结果
 
-两种方案在同一批 264 张原始验证图上评估。IoU、精确率和召回率均先累计像素混淆计数再计算。
+> [!IMPORTANT]
+> **评估边界：** 0.55 投票阈值在同一验证集上选出，属于非盲测调优（val-tuned, non-blind），不能作为无偏的泛化性能估计。官方测试集此前已用于诊断分析，当前指标仅作内部工程基准。
+>
+> **Evaluation boundary:** The 0.55 vote threshold was selected on the same validation set (val-tuned, non-blind) and does not provide an unbiased estimate of generalization. The official test split was previously used for diagnostic analysis. All current metrics are for internal engineering benchmarking only.
 
-| 方案 | 缺陷 IoU | 精确率 | 召回率 | 均值 ms/图 | P95 ms/图 |
-|---|---:|---:|---:|---:|---:|
-| Full1024 | 0.64000 | 0.81473 | 0.74900 | 17.83 | 21.45 |
-| Patch640 @ 0.50 | 0.70582 | 0.76814 | 0.89690 | 64.06 | 74.12 |
+两种方案在同一批 264 张原始 VisA 验证图上评估。IoU、精确率（Precision）、召回率（Recall）和 Dice 均先累计像素混淆计数再计算。
 
-表中比较了两套训练及推理流程。RTX 4060 Laptop GPU 的墙钟计时不含读取输入和写最终掩膜。Patch640 还计入切片、融合及融合分数数组落盘。在同一验证集上选择 0.55 投票阈值时，缺陷 IoU 为 0.70658。此前诊断已使用官方测试集。 [指标 CSV](reports/evaluation/comparison_summary.csv) · [实验记录](docs/experiments.md)
+| 方案 | 缺陷 IoU | 精确率（Precision） | 召回率（Recall） | F1/Dice | 均值 ms/图 | P95 ms/图 | FPS | 显存峰值 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Full1024 | 0.64000 | 0.81473 | 0.74900 | 0.78049 | 17.83 | 21.45 | — | — |
+| Patch640 @ 0.50 | 0.70582 | 0.76814 | 0.89690 | 0.82754 | 64.06 | 74.12 | — | — |
+| Patch640 @ 0.55 (val-tuned, non-blind) | 0.70658 | 0.76946 | 0.89633 | 0.82806 | — | — | — | — |
+
+表中比较了两套训练及推理流程。RTX 4060 Laptop GPU 的墙钟计时不含读取输入和写最终掩膜。Patch640 还计入切片、融合及融合分数数组落盘。0.55 行来自同一验证集上对已保存融合分数的阈值扫描。`—` 表示该设置下未测量或未记录的指标。 [指标 CSV](reports/evaluation/comparison_summary.csv) · [阈值扫描 CSV](reports/evaluation/threshold_overall.csv) · [实验记录](docs/experiments.md)
 
 ### 代表性验证案例
 
-各面板使用相同裁剪区域，IoU 按整图计算。PCB4 的 020 样本掩膜重合度较高（0.9037），046 样本大面积漏检（0.0347）。叠加图分别标出正确检出、误检和漏检像素。
+各面板使用相同裁剪区域，IoU 按投票阈值 0.50 下的整图计算。`pcb4_020` 样本掩膜重合度较高（IoU 0.9037），`pcb4_046` 样本大面积漏检（IoU 0.0347）。两张叠加图的颜色约定均为绿色 Green = True Positive（正确检出），蓝色 Blue = False Positive（误报），红色 Red = False Negative（漏检）。
 
-![PCB 缺陷分割成功案例](assets/cases/success.png)
+![pcb4_020，IoU 0.9037，Green = True Positive（正确检出），Blue = False Positive（误报），Red = False Negative（漏检）](assets/cases/success.png)
 
-![PCB 缺陷分割漏检案例](assets/cases/failure.png)
+*`pcb4_020` — IoU 0.9037。绿色 Green = True Positive（正确检出），蓝色 Blue = False Positive（误报），红色 Red = False Negative（漏检）。*
+
+![pcb4_046，IoU 0.0347，Green = True Positive（正确检出），Blue = False Positive（误报），Red = False Negative（漏检）](assets/cases/failure.png)
+
+*`pcb4_046` — IoU 0.0347。绿色 Green = True Positive（正确检出），蓝色 Blue = False Positive（误报），红色 Red = False Negative（漏检）。*
 
 [案例来源及 CC BY 4.0 署名](assets/cases/ATTRIBUTION.md)
 
@@ -103,4 +113,4 @@ python scripts/verify_patch640_onnx.py --device 0
 
 模型系列及预训练初始化来自 [Ultralytics YOLO26](https://docs.ultralytics.com/models/yolo26/)。数据来源为 Yang Zou、Jongheon Jeong、Latha Pemula、Dongqing Zhang 和 Onkar Dabeer 的 [SPot-the-Difference（ECCV 2022）](https://github.com/amazon-science/spot-diff)。案例图中的 VisA 成分按上游 [CC BY 4.0 数据许可](https://github.com/amazon-science/spot-diff/blob/main/LICENSE-DATASET)共享。
 
-仓库自身的开源许可证及基础权重、派生权重的再分发权限待确认。已安装的 Ultralytics 包声明 AGPL-3.0。详见[第三方声明](THIRD_PARTY_NOTICES.md)和[案例署名](assets/cases/ATTRIBUTION.md)。
+仓库自身的开源许可证及基础权重、派生权重的再分发权限待确认。已安装的 Ultralytics 包声明 AGPL-3.0。许可证与公开发布审查完成前，仓库应保持私有，基础及微调 PT 权重、ONNX 导出物和完整数据集在相关权限及发布范围确认前均排除在发布范围之外。详见[第三方声明 THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[案例署名](assets/cases/ATTRIBUTION.md)及[许可证审查](docs/license_compliance.md)。

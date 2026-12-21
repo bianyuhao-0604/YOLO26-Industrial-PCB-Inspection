@@ -11,7 +11,7 @@
 
 ## 验证表现
 
-在 264 张原始验证图上，Patch640 的全局缺陷 IoU / Precision / Recall 为 **0.70582 / 0.76814 / 0.89690**（投票阈值 0.50）。阈值 0.55 在同一验证集上选得，全局缺陷 IoU 为 0.70658。PCB4 的 Defect IoU 低于 Full1024。 [整图评估](../reports/evaluation/comparison_summary.csv) · [阈值报告](../reports/evaluation/threshold_overall.csv)
+在 264 张原始 VisA 验证图上，先累计像素混淆计数再计算指标。Patch640 的全局缺陷 IoU / 精确率（Precision）/ 召回率（Recall）/ Dice 为 **0.70582 / 0.76814 / 0.89690 / 0.82754**（投票阈值 0.50）。Patch640 @ 0.55 (val-tuned, non-blind) 的对应结果为 **0.70658 / 0.76946 / 0.89633 / 0.82806**，该阈值在同一验证集上选得，属于非盲测调优，不能作为无偏泛化性能估计。官方测试集此前已用于诊断分析，当前指标仅作内部工程基准。PCB4 的 Defect IoU 低于 Full1024。 [整图评估](../reports/evaluation/comparison_summary.csv) · [阈值报告](../reports/evaluation/threshold_overall.csv)
 
 ONNX 历史一致性验证覆盖 20 张验证切片，比较 CUDA PyTorch 和 CPU ONNX Runtime 的最终类别图。平均像素一致率为 99.999658%。该证据只覆盖抽样切片的输出一致性。 [ONNX 验证表](../reports/deployment/onnx_verification.csv)
 

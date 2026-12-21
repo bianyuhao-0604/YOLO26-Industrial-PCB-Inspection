@@ -31,22 +31,32 @@ Patch640 uses 640×640 windows with a 480-pixel stride and aligns the last windo
 
 ## Results
 
-Both paths were evaluated on the same 264 original validation images. Segmentation metrics pool pixel counts before computing IoU, precision and recall.
+> [!IMPORTANT]
+> **Evaluation boundary:** The 0.55 vote threshold was selected on the same validation set (val-tuned, non-blind) and does not provide an unbiased estimate of generalization. The official test split was previously used for diagnostic analysis. All current metrics are for internal engineering benchmarking only.
+>
+> **评估边界：** 0.55 投票阈值在同一验证集上选出，属于非盲测调优（val-tuned, non-blind），不能作为无偏的泛化性能估计。官方测试集此前已用于诊断分析，当前指标仅作内部工程基准。
 
-| Path | Defect IoU | Precision | Recall | Mean ms/image | P95 ms/image |
-|---|---:|---:|---:|---:|---:|
-| Full1024 | 0.64000 | 0.81473 | 0.74900 | 17.83 | 21.45 |
-| Patch640 @ 0.50 | 0.70582 | 0.76814 | 0.89690 | 64.06 | 74.12 |
+Both paths were evaluated on the same 264 original VisA validation images. Segmentation metrics pool pixel counts before computing IoU, precision, recall and Dice.
 
-The comparison covers two training and inference pipelines. The RTX 4060 Laptop GPU wall times exclude image loading and final mask writes. Patch640 also includes tiling, fusion and saving the fusion-score array. A 0.55 vote threshold reached 0.70658 defect IoU on the same validation set used to select it. The official test set was previously used for diagnostics. [Metrics CSV](reports/evaluation/comparison_summary.csv) · [Experiment record](docs/experiments.md)
+| Path | Defect IoU | Precision | Recall | F1/Dice | Mean ms/image | P95 ms/image | FPS | Peak GPU memory |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Full1024 | 0.64000 | 0.81473 | 0.74900 | 0.78049 | 17.83 | 21.45 | — | — |
+| Patch640 @ 0.50 | 0.70582 | 0.76814 | 0.89690 | 0.82754 | 64.06 | 74.12 | — | — |
+| Patch640 @ 0.55 (val-tuned, non-blind) | 0.70658 | 0.76946 | 0.89633 | 0.82806 | — | — | — | — |
+
+The comparison covers two training and inference pipelines. The RTX 4060 Laptop GPU wall times exclude image loading and final mask writes. Patch640 also includes tiling, fusion and saving the fusion-score array. The 0.55 row comes from a sweep of saved fusion scores on the same validation set. `—` denotes an unmeasured or unrecorded metric for that setting. [Metrics CSV](reports/evaluation/comparison_summary.csv) · [Threshold sweep CSV](reports/evaluation/threshold_overall.csv) · [Experiment record](docs/experiments.md)
 
 ### Representative validation cases
 
-The panels use the same crop, with IoU reported for the entire image. PCB4 sample 020 shows strong overlap (0.9037). Sample 046 shows a substantial miss (0.0347). The overlay separates correct detections, false positives and missed pixels.
+The panels use the same crop, with IoU reported for the entire image at a 0.50 vote threshold. `pcb4_020` shows strong overlap (IoU 0.9037), while `pcb4_046` shows a substantial miss (IoU 0.0347). Both overlays use Green = True Positive (TP), Blue = False Positive (FP), and Red = False Negative (FN).
 
-![Successful PCB defect segmentation](assets/cases/success.png)
+![pcb4_020: IoU 0.9037; Green = True Positive, Blue = False Positive, Red = False Negative](assets/cases/success.png)
 
-![PCB defect segmentation failure with missed area](assets/cases/failure.png)
+*`pcb4_020` — IoU 0.9037. Green = True Positive, Blue = False Positive, Red = False Negative.*
+
+![pcb4_046: IoU 0.0347; Green = True Positive, Blue = False Positive, Red = False Negative](assets/cases/failure.png)
+
+*`pcb4_046` — IoU 0.0347. Green = True Positive, Blue = False Positive, Red = False Negative.*
 
 [Case provenance and CC BY 4.0 attribution](assets/cases/ATTRIBUTION.md)
 
@@ -103,4 +113,4 @@ Completed work covers dataset preparation, training experiments, full-image vali
 
 Model family and pretrained initialization: [Ultralytics YOLO26](https://docs.ultralytics.com/models/yolo26/). Dataset: Yang Zou, Jongheon Jeong, Latha Pemula, Dongqing Zhang and Onkar Dabeer, [SPot-the-Difference, ECCV 2022](https://github.com/amazon-science/spot-diff). The VisA components in the case figures are shared under the upstream [CC BY 4.0 dataset license](https://github.com/amazon-science/spot-diff/blob/main/LICENSE-DATASET).
 
-The repository's own open-source license and base/derived weight redistribution permissions are pending. Ultralytics' installed package declares AGPL-3.0. See [third-party notices](THIRD_PARTY_NOTICES.md) and [case attribution](assets/cases/ATTRIBUTION.md).
+The repository's own open-source license and base/derived weight redistribution permissions are pending. Ultralytics' installed package declares AGPL-3.0. Keep the repository private pending licensing and release review, with base and fine-tuned PT weights, ONNX exports and the full dataset excluded from release until the relevant permissions and release scope are confirmed. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [case attribution](assets/cases/ATTRIBUTION.md) and the [licensing review](docs/license_compliance.md).
