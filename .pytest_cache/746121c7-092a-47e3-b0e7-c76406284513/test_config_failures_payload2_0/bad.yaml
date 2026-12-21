@@ -1,1 +1,0 @@
-{"initial_weights":"a","dataset_yaml":"b","run_name":"c","train":{"epochs":1,"imgsz":640,"batch":2,"device":"cpu"}}
